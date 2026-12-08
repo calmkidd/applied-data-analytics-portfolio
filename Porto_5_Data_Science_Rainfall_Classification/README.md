@@ -1,3 +1,5 @@
+![Cover](Cover_Porto_5_Rainfall_Classification_ML.png)
+
 # Rainfall Classification
 Klasifikasi curah hujan menggunakan model machine learning.
 

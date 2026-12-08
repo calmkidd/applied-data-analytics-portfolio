@@ -1,3 +1,5 @@
+![Cover](Cover_Porto_3_METAR_Visibility_Crosswind.png)
+
 # METAR Operations & Risk Audit
 Analisis operasional METAR 1 tahun (2025) untuk audit visibilitas dan crosswind.
 

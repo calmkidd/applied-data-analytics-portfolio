@@ -1,21 +1,19 @@
 # Applied Data Analytics Portfolio
 
-Repositori ini menampung 4 portofolio data pilihan yang menunjukkan kemampuan analisis, pembersihan data, machine learning, dan rekonsiliasi log menggunakan Python & Excel.
+Four end-to-end analytics projects built with Python and Excel.
 
-| # | Proyek | Tumpukan Teknologi | Ukuran Dataset | Pratinjau |
-|---|--------|-------------------|----------------|-----------|
-| 3 | **METAR Ops Risk** — Audit visibilitas & crosswind bandara pantai | Python (pandas), Excel | 2.920 baris METAR harian | ![Cover](Porto_3_Data_Analyst_METAR_Ops_Risk/Cover_Porto_3_METAR_Visibility_Crosswind.png) |
-| 5 | **Rainfall Classification** — Klasifikasi curah hujan dengan ML | Python (scikit-learn), Excel | 2.190 baris stasiun sinoptik | ![Cover](Porto_5_Data_Science_Rainfall_Classification/Cover_Porto_5_Rainfall_Classification_ML.png) |
-| 6 | **Solar PV Forecast** — Prediksi harian daya panel surya | Python (scikit-learn), Excel | 365 hari PV terukur | ![Cover](Porto_6_Data_Science_Solar_PV_Forecast/Cover_Porto_6_Solar_PV_Forecast.png) |
-| 7 | **PDF/OCR Log Reconciliation** — Ekstraksi & rekonsiliasi log aset | Python (pandas), Excel | 13 unit aset + log OCR | ![Cover](Porto_7_PDF_to_Excel_Asset_Log_Extraction/Cover_Porto_7_PDF_Log_Extraction_Audit.png) |
+| # | Project | Tools | Dataset | Preview |
+|---|---------|-------|---------|---------|
+| 3 | Coastal aerodrome METAR operations risk audit | Python (pandas), Excel | 2,920 daily METAR rows | ![Cover](Porto_3_Data_Analyst_METAR_Ops_Risk/Cover_Porto_3_METAR_Visibility_Crosswind.png) |
+| 5 | Imbalanced rainfall classification with machine learning | Python (scikit-learn), Excel | 2,190 synoptic station rows | ![Cover](Porto_5_Data_Science_Rainfall_Classification/Cover_Porto_5_Rainfall_Classification_ML.png) |
+| 6 | Day-ahead solar PV power forecast | Python (scikit-learn), Excel | 365 days of measured PV output | ![Cover](Porto_6_Data_Science_Solar_PV_Forecast/Cover_Porto_6_Solar_PV_Forecast.png) |
+| 7 | OCR/PDF field log extraction and asset reconciliation | Python (pandas), Excel | 13 assets plus OCR log text | ![Cover](Porto_7_PDF_to_Excel_Asset_Log_Extraction/Cover_Porto_7_PDF_Log_Extraction_Audit.png) |
 
-## Cara Menjalankan
+## How to use
 
-1. Masuk ke folder proyek yang diinginkan.
-2. Pasang dependensi: `pip install pandas scikit-learn openpyxl`
-3. Jalankan skrip Python yang tercantum di `README.md` masing-masing folder.
-4. Buka file `.xlsx` untuk melihat hasil analisis dalam format Excel.
+1. Open the project folder you want to inspect.
+2. Install dependencies: `pip install pandas scikit-learn openpyxl`
+3. Run the Python script named in that folder's README.
+4. Open the `.xlsx` file to see the Excel workbook.
 
-## Lisensi
-
-Data sintetis / dummy untuk keperluan portofolio. Bukan data operasional nyata.
+All data is synthetic or anonymised for portfolio use only.

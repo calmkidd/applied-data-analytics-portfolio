@@ -1,3 +1,5 @@
+![Cover](Cover_Porto_7_PDF_Log_Extraction_Audit.png)
+
 # Asset Log Reconciliation
 Ekstraksi dan rekonsiliasi log OCR PDF dengan master registry.
 
