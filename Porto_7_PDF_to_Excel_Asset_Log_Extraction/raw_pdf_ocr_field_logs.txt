@@ -1,0 +1,70 @@
+==========================================================================
+QUARTERLY FIELD TELEMETRY & SENSOR INSPECTION DUMP (EXPORTED FROM PDF OCR)
+Batch Export: Q4 Field Cycle  |  Region: East Java Coastal & Island Grid
+==========================================================================
+[LOG#001] Date: 15/11/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-4410 | Bus_Read: 12.14 V | Tech: D. Kusuma
+[LOG#002] Date: Nov 16, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 12.13 V | Tech: A. Hidayat
+[LOG#003] Date: 17-Nov-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 11.66 V | Tech: F. Santoso
+[LOG#004] Date: 2025-11-17 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-62O4 | Bus_Read: 24.02 V | Tech: R. Pratama
+[LOG#005] Date: 18/11/2025 | Asset:AST-105 (Solar Charge Controller) | S/N: SN-6290 | Bus_Read: 24.33 V | Tech: D. Kusuma
+[LOG#006] Date: Nov 19, 2025 | Asset:AST-106 (VHF Telemetry Transceiver) | S/N: SN-7031 | Bus_Read: 23.92 V | Tech: A. Hidayat
+[LOG#007] Date: 19-Nov-2025 | Asset:AST-107 (Optical Visibility Sensor) | S/N: SN-7740 | Bus_Read: 11890 mV | Tech: F. Santoso
+[LOG#008] Date: 2025-11-20 | Asset:AST-108 (Ceilometer Laser Unit) | S/N: SN-7815 | Bus_Read: 23.66 V | Tech: R. Pratama
+[LOG#009] Date: 21/11/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 11.95 V | Tech: D. Kusuma
+[LOG#009] Date: 21/11/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 11.95 V | Tech: D. Kusuma   <<DUP_PAGE_SCAN>>
+[LOG#010] Date: Nov 22, 2025 | Asset:AST-110 (Backup LiFePO4 Battery Bank) | S/N: SN-8840 | Bus_Read: 24.43 V | Tech: A. Hidayat
+[LOG#011] Date: 22-Nov-2025 | Asset:AST-111 (Campbell CR1000X Logger) | S/N: SN-9012 | Bus_Read: 10.08V | Tech: F. Santoso
+[LOG#012] Date: 2025-11-23 | Asset:AST-112 (Pyranometer CMP11) | S/N: SN-9155 | Bus_Read: 11.71 V | Tech: R. Pratama
+[LOG#013] Date: 24/11/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-4410 | Bus_Read: 12.35 V | Tech: D. Kusuma
+[LOG#014] Date: Nov 24, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 12.03 V | Tech: A. Hidayat
+[LOG#015] Date: 25-Nov-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 11.89 V | Tech: ---
+[LOG#016] Date: 2025-11-26 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-6204 | Bus_Read: 24.00 V | Tech: R. Pratama
+[LOG#017] Date: 26/11/2025 | Asset:AST-105 (Solar Charge Controller) | S/N: SN-6290 | Bus_Read: 23.66 V | Tech: D. Kusuma
+[LOG#018] Date: Nov 27, 2025 | Asset:AST-106 (VHF Telemetry Transceiver) | S/N: SN-7031 | Bus_Read: 24.24 V | Tech: A. Hidayat
+[LOG#019] Date: 28-Nov-2025 | Asset:AST-107 (Optical Visibility Sensor) | S/N: SN-774O | Bus_Read: 11.89 V | Tech: F. Santoso
+[LOG#020] Date: 2025-11-29 | Asset:AST-108 (Ceilometer Laser Unit) | S/N: SN-7815 | Bus_Read: 24.06 V | Tech: R. Pratama
+[LOG#021] Date: 29/11/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 12.39 V | Tech: D. Kusuma
+[LOG#022] Date: Nov 30, 2025 | Asset:AST-110 (Backup LiFePO4 Battery Bank) | S/N: SN-8840 | Bus_Read: 23.86 V | Tech: A. Hidayat
+[LOG#023] Date: 01-Dec-2025 | Asset:AST-111 (Campbell CR1000X Logger) | S/N: SN-9012 | Bus_Read: 12120 mV | Tech: F. Santoso
+[LOG#024] Date: 2025-12-01 | Asset:AST-112 (Pyranometer CMP11) | S/N: SN-9155 | Bus_Read: 11.76 V | Tech: R. Pratama
+[LOG#025] Date: 02/12/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-4410 | Bus_Read: 12.02 V | Tech: D. Kusuma
+[LOG#026] Date: Dec 03, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 12.16 V | Tech: A. Hidayat
+[LOG#027] Date: 03-Dec-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 11.80 V | Tech: F. Santoso
+[LOG#028] Date: 2025-12-04 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-6204 | Bus_Read: 24.09 V | Tech: R. Pratama
+[LOG#028] Date: 2025-12-04 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-6204 | Bus_Read: 24.09 V | Tech: R. Pratama   <<DUP_PAGE_SCAN>>
+[LOG#029] Date: 05/12/2025 | Asset:AST-105 (Solar Charge Controller) | S/N: SN-6290 | Bus_Read: 20.16V | Tech: D. Kusuma
+[LOG#030] Date: Dec 06, 2025 | Asset:AST-106 (VHF Telemetry Transceiver) | S/N: SN-7031 | Bus_Read: 23.71 V | Tech: A. Hidayat
+[LOG#031] Date: 06-Dec-2025 | Asset:AST-107 (Optical Visibility Sensor) | S/N: SN-7740 | Bus_Read: 11.96 V | Tech: F. Santoso
+[LOG#032] Date: 2025-12-07 | Asset:AST-108 (Ceilometer Laser Unit) | S/N: SN-7815 | Bus_Read: 23.83 V | Tech: R. Pratama
+[LOG#033] Date: 08/12/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 11.77 V | Tech: D. Kusuma
+[LOG#034] Date: Dec 08, 2025 | Asset:AST-110 (Backup LiFePO4 Battery Bank) | S/N: SN-8840 | Bus_Read: 23.84 V | Tech: A. Hidayat
+[LOG#035] Date: 09-Dec-2025 | Asset:AST-111 (Campbell CR1000X Logger) | S/N: SN-9012 | Bus_Read: 12.08 V | Tech: F. Santoso
+[LOG#036] Date: 2025-12-10 | Asset:AST-112 (Pyranometer CMP11) | S/N: SN-9155 | Bus_Read: 12.13 V | Tech: R. Pratama
+[LOG#037] Date: 10/12/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-44IO | Bus_Read: 12.28 V | Tech: D. Kusuma
+[LOG#038] Date: Dec 11, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 11.84 V | Tech: A. Hidayat
+[LOG#039] Date: 12-Dec-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 12.27 V | Tech: F. Santoso
+[LOG#040] Date: 2025-12-13 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-6204 | Bus_Read: 24.36 V | Tech: R. Pratama
+[LOG#041] Date: 13/12/2025 | Asset:AST-105 (Solar Charge Controller) | S/N: SN-6290 | Bus_Read: 24290 mV | Tech: D. Kusuma
+[LOG#042] Date: Dec 14, 2025 | Asset:AST-106 (VHF Telemetry Transceiver) | S/N: SN-7031 | Bus_Read: 24.44 V | Tech: A. Hidayat
+[LOG#043] Date: 15-Dec-2025 | Asset:AST-107 (Optical Visibility Sensor) | S/N: SN-7740 | Bus_Read: 12.06 V | Tech: F. Santoso
+[LOG#044] Date: 2025-12-15 | Asset:AST-108 (Ceilometer Laser Unit) | S/N: SN-7815 | Bus_Read: 24.03 V | Tech: R. Pratama
+[LOG#045] Date: 16/12/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 12.00 V | Tech: D. Kusuma
+[LOG#046] Date: Dec 17, 2025 | Asset:AST-110 (Backup LiFePO4 Battery Bank) | S/N: SN-8840 | Bus_Read: 20.16V | Tech: A. Hidayat
+[LOG#047] Date: 17-Dec-2025 | Asset:AST-111 (Campbell CR1000X Logger) | S/N: SN-9012 | Bus_Read: 11.81 V | Tech: F. Santoso
+[LOG#048] Date: 2025-12-18 | Asset:AST-112 (Pyranometer CMP11) | S/N: SN-9155 | Bus_Read: 12.38 V | Tech: R. Pratama
+[LOG#049] Date: 19/12/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-4410 | Bus_Read: 12.07 V | Tech: D. Kusuma
+[LOG#050] Date: Dec 20, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 11.71 V | Tech: A. Hidayat
+[LOG#051] Date: 20-Dec-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 11.78 V | Tech: F. Santoso
+[LOG#052] Date: 2025-12-21 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-62O4 | Bus_Read: 24.07 V | Tech: R. Pratama
+[LOG#053] Date: 22/12/2025 | Asset:AST-105 (Solar Charge Controller) | S/N: SN-6290 | Bus_Read: 23.67 V | Tech: D. Kusuma
+[LOG#054] Date: Dec 22, 2025 | Asset:AST-106 (VHF Telemetry Transceiver) | S/N: SN-7031 | Bus_Read: 24.12 V | Tech: A. Hidayat
+[LOG#055] Date: 23-Dec-2025 | Asset:AST-107 (Optical Visibility Sensor) | S/N: SN-7740 | Bus_Read: 12.41 V | Tech: F. Santoso
+[LOG#056] Date: 2025-12-24 | Asset:AST-108 (Ceilometer Laser Unit) | S/N: SN-7815 | Bus_Read: 24.06 V | Tech: R. Pratama
+[LOG#057] Date: 24/12/2025 | Asset:AST-109 (Temp/RH Probe HMP155) | S/N: SN-8320 | Bus_Read: 11.70 V | Tech: D. Kusuma
+[LOG#058] Date: Dec 25, 2025 | Asset:AST-110 (Backup LiFePO4 Battery Bank) | S/N: SN-8840 | Bus_Read: 23680 mV | Tech: A. Hidayat
+[LOG#059] Date: 26-Dec-2025 | Asset:AST-111 (Campbell CR1000X Logger) | S/N: SN-9012 | Bus_Read: 11.83 V | Tech: F. Santoso
+[LOG#060] Date: 2025-12-27 | Asset:AST-112 (Pyranometer CMP11) | S/N: SN-9155 | Bus_Read: 12.43 V | Tech: R. Pratama
+[LOG#061] Date: 27/12/2025 | Asset:AST-101 (Barometer PTB330) | S/N: SN-4410 | Bus_Read: 12.30 V | Tech: D. Kusuma
+[LOG#062] Date: Dec 28, 2025 | Asset:AST-102 (Ultrasonic Anemometer) | S/N: SN-4482 | Bus_Read: 12.03 V | Tech: A. Hidayat
+[LOG#063] Date: 29-Dec-2025 | Asset:AST-103 (Tipping Bucket Rain Gauge) | S/N: SN-5109 | Bus_Read: 12.33 V | Tech: F. Santoso
+[LOG#064] Date: 2025-12-29 | Asset:AST-104 (Tide & Wave Radar Sensor) | S/N: SN-6204 | Bus_Read: 23.76 V | Tech: R. Pratama

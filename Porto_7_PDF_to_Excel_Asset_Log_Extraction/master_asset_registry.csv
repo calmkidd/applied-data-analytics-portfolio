@@ -1,0 +1,13 @@
+Asset_ID,Equipment_Model,Master_Serial,Site_Location,Nominal_Bus_V,Calib_Due_Date
+AST-101,Barometer PTB330,SN-4410,Site-A Coastal Pier,12.0,2026-03-15
+AST-102,Ultrasonic Anemometer,SN-4482,Site-A Coastal Pier,12.0,2026-04-10
+AST-103,Tipping Bucket Rain Gauge,SN-5109,Site-A Coastal Pier,12.0,2026-02-20
+AST-104,Tide & Wave Radar Sensor,SN-6204,Site-B Island Beacon,24.0,2025-11-01
+AST-105,Solar Charge Controller,SN-6290,Site-B Island Beacon,24.0,2026-05-12
+AST-106,VHF Telemetry Transceiver,SN-7031,Site-B Island Beacon,24.0,2026-01-30
+AST-107,Optical Visibility Sensor,SN-7740,Site-C Runway East,12.0,2025-10-15
+AST-108,Ceilometer Laser Unit,SN-7815,Site-C Runway East,24.0,2026-06-01
+AST-109,Temp/RH Probe HMP155,SN-8320,Site-C Runway East,12.0,2025-09-25
+AST-110,Backup LiFePO4 Battery Bank,SN-8840,Site-D Harbor Relay,24.0,2026-04-25
+AST-111,Campbell CR1000X Logger,SN-9012,Site-D Harbor Relay,12.0,2026-07-14
+AST-112,Pyranometer CMP11,SN-9155,Site-D Harbor Relay,12.0,2025-10-05
